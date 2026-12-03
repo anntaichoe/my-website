@@ -10,7 +10,7 @@ const SECTIONS = [
   { id: 'about', h: 'About', keys: ['home_board', 'home_desk', 'home_dogs'],
     desc: 'Ann T. Choe, PhD - applied linguist with a technology focus, working on conversation design, generative AI and product design.' },
   { id: 'qualifications', h: 'Qualifications', keys: ['dome_desk', 'dome_diplomas', 'dome_certs', 'dome_awards'],
-    desc: 'Work experience at NVIDIA, JumpstartAI and Duolingo English Test, three degrees, certifications, grants and awards.' },
+    desc: 'Work experience at NVIDIA, the Hawaiʻi Center for AI, JumpstartAI and Duolingo English Test, three degrees, certifications, grants and awards.' },
   { id: 'projects', h: 'Projects', keys: ['mus_one', 'mus_two', 'mus_three', 'mus_four'],
     desc: 'GOALL, a Chinese reading app; UX and conversation design work; and Tangle with Ann, a Zendala course.' },
   { id: 'research', h: 'Research', keys: ['lib_papers', 'lib_shelves'],

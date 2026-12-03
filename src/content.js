@@ -1,7 +1,7 @@
 /* Single source of truth for the 3D panels AND the classic view. */
 export const CONTENT = {
   home: { eye: '01 / HOME', title: 'About me', body: '<p>Applied linguist with a technology focus. I design and build things that improve how people and machines talk to each other.</p>', tags: ['Conversation Design', 'Generative AI', 'Product Design', 'Applied Linguistics', 'UX Design', 'Conversation Analysis', 'Mandarin Chinese', 'Korean'], list: ['Generative AI Analyst', 'Conversation Designer', 'Product Designer', 'Applied Linguistics Researcher'], cta: 'Step inside the cottage', room: true },
-  dome: { eye: '02 / QUALIFICATIONS', title: 'The Glass Conservatory', body: '<p>Experience, education, credentials, grants and awards.</p>', list: ['NVIDIA \u00b7 JumpstartAI \u00b7 Duolingo English Test', 'PhD, EdM, MA', '3 certifications', '4 grants, 13 awards'], cta: 'Step inside the conservatory', room: true },
+  dome: { eye: '02 / QUALIFICATIONS', title: 'The Glass Conservatory', body: '<p>Experience, education, credentials, grants and awards.</p>', list: ['NVIDIA \u00b7 Hawai\u02bbi Center for AI \u00b7 JumpstartAI \u00b7 Duolingo English Test', 'PhD, EdM, MA', '3 certifications', '4 grants, 13 awards'], cta: 'Step inside the conservatory', room: true },
   museum: { eye: '03 / PROJECTS', title: 'The Project Museum', body: '<p>One gallery per project. Walk in and pick an exhibit.</p>', list: ['GOALL - Chinese reading app', 'UX &amp; conversation design', 'Tangle with Ann - Zendala course', 'Vibecoding 101 - instructional design'], cta: 'Step inside the museum', room: true },
   library: { eye: '04 / RESEARCH', title: 'The Research Library', body: '<p>Conversation analysis, second language learning, and human\u2013AI interaction.</p>', list: ['10 peer-reviewed articles', '4 chapters &amp; proceedings', '7 working papers', '1 book review'], cta: 'Step inside the library', room: true },
   school: { eye: '05 / TEACHING', title: 'The University', body: '<p>Teaching philosophy and seventeen courses across two universities.</p>', list: ['UH M\u0101noa \u00b7 6 courses', 'Hawai\u02bbi Pacific University \u00b7 11 courses'], cta: 'Step inside the university', room: true },
@@ -141,7 +141,8 @@ export const INFO = {
     body: '', list: ['Conversation Design - Conversational Academy, 2023', 'Product Design - Dribbble, 2022', 'Artificial Intelligence &amp; Machine Learning - Texas McCombs School of Business, 2021'] },
   dome_desk: { eye: 'QUALIFICATIONS · THE DESK', title: 'Work experience',
     body: UL([
-      '<b>Lead Generative AI Analyst</b> · NVIDIA <span class="muted">Nov 2024 - present</span>',
+      '<b>Lead Generative AI Analyst</b> · NVIDIA <span class="muted">Nov 2024 - present</span><br>At company town halls, managers displayed my name for two projects I led.',
+      '<b>Volunteer AI Research Analyst</b> · Hawaiʻi Center for AI (HAI) <span class="muted">Mar 2024 - Aug 2025</span><br>Offered workshops for the general public on using AI for everyday tasks.',
       '<b>AI Solutions Consultant</b> · JumpstartAI <span class="muted">Jan 2024 - Oct 2024</span>',
       '<b>AI Data Specialist</b> · Duolingo English Test <span class="muted">Nov 2021 - May 2022</span>'
     ]) + H('What I bring') + '<p>Conversation design, product design, generative AI evaluation, human-computer interaction, multimodality, and applied linguistics - in English, Mandarin Chinese and Korean.</p>',
@@ -162,7 +163,7 @@ export const INFO = {
       ])
       + H('Awards')
       + UL([
-        'Honorable Mention, Scarpa Faculty Change Makers Fellowship <span class="muted">2026</span>',
+        'Honorable Mention, Scarpa Faculty Change Makers Fellowship - Hawaiʻi Pacific University <span class="muted">2026</span>',
         'Best AI Project - Honolulu Tech Week Hackathon <span class="muted">2024</span>',
         'Calvin Shindo Student Venture Fund - PACE, Shidler College of Business <span class="muted">2024</span>',
         'Achievement Scholarship - UH Mānoa Second Language Studies <span class="muted">2023</span>',
