@@ -142,7 +142,7 @@ export const INFO = {
   dome_desk: { eye: 'QUALIFICATIONS · THE DESK', title: 'Work experience',
     body: UL([
       '<b>Lead Generative AI Analyst</b> · NVIDIA <span class="muted">Nov 2024 - present</span><br>At company town halls, managers displayed my name for two projects I led.',
-      '<b>Volunteer AI Research Analyst</b> · Hawaiʻi Center for AI (HAI) <span class="muted">Mar 2024 - Aug 2025</span><br>Offered workshops for the general public on using AI for everyday tasks.',
+      '<b>Volunteer AI Research Analyst</b> · Hawaiʻi Center for AI (HAI) <span class="muted">Mar 2024 - Aug 2025</span><br>Created AI learning materials and offered workshops for the general public on using AI for everyday tasks.',
       '<b>AI Solutions Consultant</b> · JumpstartAI <span class="muted">Jan 2024 - Oct 2024</span>',
       '<b>AI Data Specialist</b> · Duolingo English Test <span class="muted">Nov 2021 - May 2022</span>'
     ]) + H('What I bring') + '<p>Conversation design, product design, generative AI evaluation, human-computer interaction, multimodality, and applied linguistics - in English, Mandarin Chinese and Korean.</p>',
