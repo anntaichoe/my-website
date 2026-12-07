@@ -12,7 +12,7 @@ const SECTIONS = [
   { id: 'qualifications', h: 'Qualifications', keys: ['dome_desk', 'dome_diplomas', 'dome_certs', 'dome_awards'],
     desc: 'Work experience at NVIDIA, the Hawaiʻi Center for AI, JumpstartAI and Duolingo English Test, three degrees, certifications, grants and awards.' },
   { id: 'projects', h: 'Projects', keys: ['mus_one', 'mus_two', 'mus_three', 'mus_four', 'mus_five'],
-    desc: 'GOALL, a Chinese reading app; UX and conversation design work; Tangle with Ann, a Zendala course; Vibecoding 101; and WTFridge, a food tracker.' },
+    desc: 'GOALL, a Chinese reading app; UX and conversation design work; Tangle with Ann, a Zendala course; Vibecoding 101; and WTFridge!, a food tracker.' },
   { id: 'research', h: 'Research', keys: ['lib_papers', 'lib_shelves'],
     desc: 'Conversation analysis, second language learning and human-AI interaction: peer-reviewed articles, chapters and working papers.' },
   { id: 'teaching', h: 'Teaching', keys: ['sch_board', 'sch_desks', 'sch_testimonials'],
